@@ -1,2 +1,5 @@
 .DS_Store
 .ipynb_checkpoints/
+*.db
+customers.csv
+store_customers.csv
