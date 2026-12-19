@@ -9,3 +9,4 @@ Module 5: Visualization and t-tests
 Module 6: SQL and databases
 Module 7: Machine learning (train, test, evaluate)
 Module 8: AI-assisted analysis, verified
+Module 9: Cloud computing and portfolio
